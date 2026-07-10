@@ -10,7 +10,7 @@ This is my first end-to-end data analytics project — from raw data to a fully 
 
 The project uses **`Sales_Data_10K.xlsx`**, a 10,000-row sales transactions dataset with supporting lookup tables.
 
-📥 **Dataset link:** [Sales_Data_10K.xlsx](https://github.com/bibrilliancetamil/powerbi-sales-performance-dashboard/blob/main/Sales_Data_10K.xlsx)
+📥 **Dataset link:** [Sales_Data_10K.xlsx](./Sales_Data_10K.xlsx)
 
 ### Tables & Schema
 
