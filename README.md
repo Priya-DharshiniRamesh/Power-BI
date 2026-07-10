@@ -70,8 +70,8 @@ The `.pbix` file contains **9 report pages**, each focused on a different angle 
 ## 🚀 How to Use
 
 1. Clone or download this repository.
-   ```bash
-   git clone https://github.com/Priya-DharshiniRamesh/Power-BI.git
+   ```
+   https://github.com/Priya-DharshiniRamesh/Power-BI.git
    ```
 2. Open `Sales_Performance_Dashboard.pbix` in **Power BI Desktop** (free download from [Microsoft](https://powerbi.microsoft.com/desktop/)).
 3. Explore the report pages using the tabs at the bottom and interact with the slicers to filter by region, segment, team, category, or date.
